@@ -1,0 +1,5 @@
+# @duma520/dsh-busy-workspace bundle declaration (local DSH 0.4.0 compat fork
+# of dsh-plugin-busy-workspace): insert one Cordis entry into the host composite.
+- insert:
+    - id: dsh-busy-workspace
+      name: "@duma520/dsh-busy-workspace"

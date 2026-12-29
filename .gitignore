@@ -1,0 +1,15 @@
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
+*.tmp
+.browser-ops/
+
+# 本地凭据 / 发布产物，绝不入库
+.npmrc
+*.tgz
+
+# 本地归档、临时工作目录与运行期探针产物
+version/
+.probe-work/
+.browser-ops/
